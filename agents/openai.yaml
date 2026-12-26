@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-040"
-  short_description: "涂鸦同伴：保留照片里最值得记住的真实主体，再加几个黑线小人演一场微型戏"
+  short_description: "黑线火柴人·实拍混搭手绘·单格漫画：保留照片里最值得记住的真实主体，再加几个黑线小人演一场微型戏"
   default_prompt: "Use $xxd-panel-040 to turn my photo into Doodle Companion artwork."
 
 policy:
