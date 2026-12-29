@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 040｜Doodle Companion
+# XXD Panel 040｜Black-Line Doodles · Mixed-Media Collage · Single-Panel Gag
 
 **Keeps the one real thing in your photo most worth remembering and lets a few black-line doodle people act out a small story around it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A few black-line doodle figures stage tiny scenes around a real subject from a photo. They stand on top of a setting sun or cling to the side of an arm, with a handwritten aside tucked beside them.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090834371423183135"><img src="./assets/examples/sample-01.jpg" alt="A figure pulls your eye in a loop"></a><br><strong>A figure pulls your eye in a loop</strong><br>In the sea sunset one, the orange-yellow semicircle and the little boat are enlarged and placed in the centre of an off-white background. The warm colour catches your eye first. Then your gaze travels in a loop along the rope a black-line doodle figure uses to tug the sun, past the telescope on top and the ladder on the side of the boat, before gliding straight to “SUN SHIFT” in the bottom-right corner.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090834371423183135"><img src="./assets/examples/sample-02.jpg" alt="Climbing a leaf like a small hill"></a><br><strong>Climbing a leaf like a small hill</strong><br>In the lake-and-trees one, the blue and gold ripples are cropped into a leaf with a stem. The dark branches double as veins, so you still recognise the lake straight away. Yet one black-line doodle figure climbs a ladder leaning against the edge, while another walks a dog under the stem. That turns a palm-sized leaf into a small hill, and the contrast in scale is really funny.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Do it in three steps. First, lift the real subject, texture and all, away from its background and place it on a clean pale ground. Next, following its outline and pose, add a few black-line doodle figures playing off it, so their actions actually answer what the subject is doing. Finish with a short handwritten aside beside them.
+
+Copy this line:
+
+> Keep the photo subject's real texture and pose, clear the background, and place it on a pale off-white ground. Following its outline and direction, place three to five minimalist black-line doodle figures beside the subject to interact with it, paired with a short, humorous handwritten aside.
+
+**When to use it:** A cat stretching out a paw, a person's shadow on the ground, a moment of someone bowing their head with a hand to their forehead, a little boat under a setting sun, or the moon peeking through dark tree silhouettes.
+
+**Formerly:** Doodle Companion<br>**Keywords:** Real subject · Black-line figures · Tiny story · Lots of whitespace · Everyday tales
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 040 prompt.
 
-- **What it looks like:** At the centre is one real subject chosen from the photo, still looking like itself in material and form, with its angle, light and colour gently improved and anything unrelated to the story left out. A few minimal black-line doodle figures gather around it, acting on what the photo is about: answering it, enlarging it or turning its story upside down. The background is cream or pale with plenty of space; the subject carries the colour while the figures and text are fine black or dark-grey lines. The text is one short, easy, slightly funny or punning handwritten line, like a figure's thought or an aside, never just the object's name.
-- **Keywords:** Real subject · Black-line figures · Tiny story · Lots of whitespace · Everyday tales
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

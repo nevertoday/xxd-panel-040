@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 040｜Doodle Companion: keeps the one real subject that best tells the photo's story — its material and identity intact, colours lightly purified — and surrounds it with a few minimal black-line doodle figures whose actions answer, enlarge or flip that story. A cream or pale background leaves plenty of whitespace; the figures and a very short, light, witty handwritten line (a pun, a thought or an aside, never the object's name) are in black or dark-grey line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-040 or asks for real objects with doodle people, playful stick-figure stories or witty editorial posters from a photo.",
+  "skill_description": "XXD Panel 040｜Black-Line Doodles · Mixed-Media Collage · Single-Panel Gag: keeps the one real subject that best tells the photo's story — its material and identity intact, colours lightly purified — and surrounds it with a few minimal black-line doodle figures whose actions answer, enlarge or flip that story. A cream or pale background leaves plenty of whitespace; the figures and a very short, light, witty handwritten line (a pun, a thought or an aside, never the object's name) are in black or dark-grey line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-040 or asks for real objects with doodle people, playful stick-figure stories or witty editorial posters from a photo. Formerly Doodle Companion.",
   "short_description": "黑线火柴人·实拍混搭手绘·单格漫画：保留照片里最值得记住的真实主体，再加几个黑线小人演一场微型戏",
   "zh-CN": {
     "name": "黑线火柴人·实拍混搭手绘·单格漫画",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Doodle Companion",
+    "name": "Black-Line Doodles · Mixed-Media Collage · Single-Panel Gag",
+    "old_name": "Doodle Companion",
+    "open": "A few black-line doodle figures stage tiny scenes around a real subject from a photo. They stand on top of a setting sun or cling to the side of an arm, with a handwritten aside tucked beside them.",
+    "points": [
+      {
+        "title": "A figure pulls your eye in a loop",
+        "text": "In the sea sunset one, the orange-yellow semicircle and the little boat are enlarged and placed in the centre of an off-white background. The warm colour catches your eye first. Then your gaze travels in a loop along the rope a black-line doodle figure uses to tug the sun, past the telescope on top and the ladder on the side of the boat, before gliding straight to “SUN SHIFT” in the bottom-right corner.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "Climbing a leaf like a small hill",
+        "text": "In the lake-and-trees one, the blue and gold ripples are cropped into a leaf with a stem. The dark branches double as veins, so you still recognise the lake straight away. Yet one black-line doodle figure climbs a ladder leaning against the edge, while another walks a dog under the stem. That turns a palm-sized leaf into a small hill, and the contrast in scale is really funny.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "Do it in three steps. First, lift the real subject, texture and all, away from its background and place it on a clean pale ground. Next, following its outline and pose, add a few black-line doodle figures playing off it, so their actions actually answer what the subject is doing. Finish with a short handwritten aside beside them.",
+    "trick_prompt": "Keep the photo subject's real texture and pose, clear the background, and place it on a pale off-white ground. Following its outline and direction, place three to five minimalist black-line doodle figures beside the subject to interact with it, paired with a short, humorous handwritten aside.",
+    "when": "A cat stretching out a paw, a person's shadow on the ground, a moment of someone bowing their head with a hand to their forehead, a little boat under a setting sun, or the moon peeking through dark tree silhouettes.",
     "tagline": "Keeps the one real thing in your photo most worth remembering and lets a few black-line doodle people act out a small story around it.",
     "look": "At the centre is one real subject chosen from the photo, still looking like itself in material and form, with its angle, light and colour gently improved and anything unrelated to the story left out. A few minimal black-line doodle figures gather around it, acting on what the photo is about: answering it, enlarging it or turning its story upside down. The background is cream or pale with plenty of space; the subject carries the colour while the figures and text are fine black or dark-grey lines. The text is one short, easy, slightly funny or punning handwritten line, like a figure's thought or an aside, never just the object's name.",
     "traits": ["Real subject", "Black-line figures", "Tiny story", "Lots of whitespace", "Everyday tales"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "落書きの相棒",
-    "tagline": "写真でいちばん覚えておきたい実物を残し、黒い線の小人たちがそのまわりで小さな劇を演じます。",
+    "name": "黒線の小人・写真と手描きのコラージュ・1コマ漫画",
+    "old_name": "落書きの相棒",
+    "open": "リアルな被写体のまわりで、黒線の小人たちが小さな芝居を繰り広げます。夕日のてっぺんに立ったり、腕のそばにしがみついたりして、横には手書きのひとことキャプションが添えられています。",
+    "points": [
+      {
+        "title": "小人のロープが視線をぐるっと一周させる",
+        "text": "海の夕日の1枚は、オレンジと黄色の半円と小舟を大きくして、オフホワイトの背景の中央に置いています。まず暖色に目が吸い寄せられます。視線はそこから、黒線の小人が太陽を引くロープ、てっぺんの望遠鏡、舟の横のはしごの順にぐるっと一周し、右下の「SUN SHIFT」へすっとすべり込みます。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "1枚の葉っぱを小山に見立てて登る",
+        "text": "木のシルエットに囲まれた湖面の1枚は、青と金色のさざ波を葉柄つきの1枚の葉の形に切り抜いています。黒い木の枝がちょうど葉脈になり、ひと目で湖面だとわかります。ところが黒線の小人がはしごをかけて葉のふちを登ったり、犬を連れて葉柄の下を通り過ぎたりするおかげで、手のひらほどの葉が小さな丘のように見えて、サイズ感のギャップがくすっと笑えます。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "手順は3つだけです。まず、リアルな被写体を素材感ごと切り抜き、背景をきれいに消して、淡い地に置きます。次に、その輪郭や動きに沿って黒線の小人を何人か描き足し、被写体と掛け合う動作にするのがコツです。最後に、そばに手書きのひとことキャプションを添えればできあがりです。",
+    "trick_prompt": "写真の主役の素材感と姿勢を残し、背景を消してオフホワイトの淡い無地に配置する。輪郭と向きに沿って、そばにミニマルな黒線の小人を3〜5人描き足してやり取りさせ、短くてユーモアのある手書きのひとことキャプションを添える。",
+    "when": "前足を伸ばす猫、地面に映る人の影、うつむいて額を押さえる瞬間、あるいは夕日の下の小舟や木陰から覗く月。",
+    "tagline": "写真の中でいちばん印象に残るリアルな被写体を残し、まわりで何人かの黒線の小人が小さな芝居を演じます。",
     "look": "中心には写真から選んだ実物の主役が一つ、素材感も姿もそのままに置かれ、角度、光、色は少し整え、物語に関係のないものは省きます。そのまわりには、ごくシンプルな黒線の落書きの小人が数人いて、写真の文脈に合わせて動きます。主役に応えたり、話を大きくしたり、逆さまにしたり。背景は生成りか淡い色で余白をたっぷりとり、色は主役が担い、小人と文字は黒か濃いグレーの細い線です。文字は短く軽い、少しユーモアやだじゃれのある手書きの一言で、小人のつぶやきや心の声のように入り、物の名前は書きません。",
-    "traits": ["実物の主役", "黒線の小人", "小さな物語", "たっぷりの余白", "暮らしの話"],
+    "traits": ["リアルな被写体", "黒線の小人", "小さな物語", "たっぷりの余白", "日常のエピソード"],
     "good": [
       "主役がはっきりした物や食べ物：コーヒーカップ、ケーキ一切れ、スリッパ、サボテン",
       "ちょっとした意外さやユーモアのある瞬間：巨大なスイカ、眠る猫、ぱんぱんのスーツケース",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "낙서 친구",
-    "tagline": "사진에서 가장 기억할 만한 실제 대상을 남기고, 검은 선 낙서 사람들이 그 주위에서 작은 연극을 펼칩니다.",
+    "name": "검은 선 스틱맨 · 실사와 손그림 혼합 · 한 컷 만화",
+    "old_name": "낙서 친구",
+    "open": "검은 선 스틱맨 몇 명이 실사 피사체 둘레에서 작은 상황극을 펼쳐요. 지는 해 꼭대기에 올라서거나 팔 옆에 매달리고, 옆에는 손글씨 내레이션도 한 줄 남겨 두죠.",
+    "points": [
+      {
+        "title": "줄 당기는 스틱맨 따라 도는 시선",
+        "text": "바다 노을 그림이에요. 주황·노란빛 반원과 작은 배를 키워 미색 바탕 한가운데 두었어요. 먼저 따뜻한 색에 눈이 붙잡히고, 검은 선 스틱맨이 해를 당기는 줄과 꼭대기 망원경, 배 옆 사다리를 따라 시선이 한 바퀴 돌아요. 그대로 오른쪽 아래 'SUN SHIFT'까지 스르르 이어지죠.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "나뭇잎 한 장을 작은 산처럼 오르기",
+        "text": "나무 실루엣에 둘러싸인 호수 그림이에요. 푸른빛과 금빛 물결을 잎자루 달린 나뭇잎 모양으로 오려 내고, 검은 나뭇가지는 그대로 잎맥으로 삼았는데도 한눈에 호수인 게 보여요. 그런데 검은 선 캐릭터들이 사다리를 대고 잎 가장자리를 오르고, 강아지를 데리고 잎자루 아래를 지나가요. 손바닥만 한 잎이 작은 언덕처럼 커 보이는 크기 대비가 꽤 재밌어요.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "세 단계로 나누어 보세요. 먼저 실제 주 피사체를 재질 그대로 연한 바탕에 옮기고, 배경은 깨끗이 비워요. 이어서 윤곽과 움직임을 따라 검은 선 스틱맨 몇 명을 덧붙이는데, 동작이 피사체와 말을 주고받듯 이어져야 해요. 마지막으로 옆에 손글씨 내레이션 한 줄을 보태면 끝나요.",
+    "trick_prompt": "사진 속 주 피사체의 실제 재질과 자세를 유지한 채 배경을 비워 연한 미색 바탕에 배치, 윤곽과 방향을 따라 주변에 미니멀한 검은 선 스틱맨 3~5명을 추가해 상호작용하는 장면을 연출하고 짧고 유머러스한 손글씨 내레이션 한 줄을 더함.",
+    "when": "앞발을 뻗은 고양이, 바닥에 드리운 사람 그림자, 고개 숙여 이마를 짚는 순간. 아니면 노을 아래 작은 배나 나뭇가지 사이로 비치는 달.",
+    "tagline": "사진에서 가장 기억할 만한 실사 피사체를 남기고, 검은 선 스틱맨 몇 명이 그 주변에서 작은 상황극을 펼칩니다.",
     "look": "가운데에는 사진에서 고른 실제 주인공 하나가 재질과 모습을 그대로 지닌 채 놓이고, 각도와 빛과 색은 조금 다듬고 이야기와 상관없는 것은 덜어 냅니다. 그 주위에 아주 단순한 검은 선 낙서 사람 몇 명이 사진의 맥락에 맞춰 움직입니다. 주인공에게 대답하거나, 이야기를 키우거나, 거꾸로 뒤집기도 합니다. 배경은 미색이나 연한 색으로 여백이 넉넉하고, 색은 주인공이 맡으며 사람과 글자는 검정이나 짙은 회색 가는 선입니다. 글자는 짧고 가벼우며 약간의 유머나 말장난이 있는 손글씨 한마디로, 낙서 사람의 속마음이나 혼잣말처럼 들어가고 물건 이름은 쓰지 않습니다.",
-    "traits": ["실제 주인공", "검은 선 사람", "작은 이야기", "넉넉한 여백", "생활 이야기"],
+    "traits": ["실사 피사체", "검은 선 스틱맨", "작은 서사", "넉넉한 여백", "일상 이야기"],
     "good": [
       "주인공이 분명한 사물이나 음식: 커피잔, 케이크 한 조각, 슬리퍼, 선인장",
       "작은 반전이나 유머가 있는 순간: 거대한 수박, 잠든 고양이, 꽉 찬 여행 가방",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رفيق الخربشة",
-    "tagline": "يُبقي الشيء الحقيقي الأجدر بالتذكّر في صورتك، ويترك شخوصاً مخربشة بخطوط سوداء تمثّل حوله حكاية صغيرة.",
+    "name": "شخصيات عصوية · دمج صورة برسم يدوي · كاريكاتير بكادر واحد",
+    "old_name": "رفيق الخربشة",
+    "open": "بضع شخصيات عصوية بخطوط سوداء تمثّل مشهداً صغيراً حول عنصر من صورة واقعية؛ تقف فوق قمة شمس الغروب أو تتعلّق بجانب ذراع. وبجوارها جملة قصيرة مكتوبة بخط اليد كأنها تعليق من خارج المشهد.",
+    "points": [
+      {
+        "title": "سحب الحبل يقود العين في جولة",
+        "text": "في صورة الغروب فوق البحر، جرى تكبير نصف الدائرة البرتقالي المصفرّ والقارب الصغير ووضعهما في وسط خلفية عاجية. تنجذب العين أولاً إلى اللون الدافئ، ثم تدور متتبّعةً حبل شخصية عصوية مرسومة بخط أسود تسحب الشمس، فتمرّ بالمنظار أعلى القرص وبالسلّم على جانب القارب. وهكذا تنزلق النظرة مباشرةً إلى عبارة «SUN SHIFT» (مناوبة الشمس) في الزاوية السفلية اليمنى.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "تسلّق ورقة شجر كأنها تلّ صغير",
+        "text": "في صورة البحيرة وظلال الأشجار، قُصّت تموّجات الماء الزرقاء والذهبية على شكل ورقة شجر لها عُنق، وصارت أغصان الشجر السوداء عروقها، مع بقاء سطح البحيرة واضحاً للعين من النظرة الأولى. لكن شخصية عصوية بخط أسود تسند سلّماً إلى حافة الورقة لتتسلّقها، وأخرى تقود كلباً تمرّ به من تحت عُنق الورقة. فتبدو ورقة الشجر التي بحجم الكفّ كأنها تلّ صغير، وهذا التباين في الحجم هو ما يجعل المشهد طريفاً.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "ثلاث خطوات تكفي: أولاً امسح الخلفية الأصلية بالكامل وانقل العنصر الواقعي بخامته إلى خلفية فاتحة. ثم أضف بمحاذاة خطوطه الخارجية واتجاه حركته بضع شخصيات عصوية بخطوط سوداء تشاركه المشهد، بحيث تتفاعل حركتها مع فعله وتكمله. وأخيراً أضف بجانبه تعليقاً قصيراً من خارج المشهد مكتوباً بخط اليد.",
+    "trick_prompt": "احتفظ بالعنصر الرئيسي من الصورة بخامته الحقيقية ووضعيته، وامسح الخلفية وضعه على خلفية عاجية فاتحة. وبمحاذاة خطوطه الخارجية واتجاهه، أضف بجانبه من 3 إلى 5 شخصيات عصوية شديدة البساطة بخطوط سوداء تتفاعل معه في مشهد واحد، مع تعليق قصير وطريف من خارج المشهد مكتوب بخط اليد.",
+    "when": "قطة تمدّ مخلبها، أو ظل شخص على الأرض، أو لحظة يحني فيها شخص رأسه ويسند جبينه بيده، أو قارب تحت شمس الغروب، أو قمر يطلّ من بين ظلال الأشجار.",
+    "tagline": "يُبقي العنصر الواقعي الأجدر بالتذكّر في الصورة، ويدع بضع شخصيات عصوية بخطوط سوداء تمثّل حوله مشهداً صغيراً.",
     "look": "في المركز عنصر حقيقي واحد مختار من الصورة، يبقى على هيئته ومادته، مع تحسين خفيف لزاويته وضوئه ولونه وحذف ما لا يخدم الحكاية. حوله بضعة شخوص مخربشة بخطوط سوداء بسيطة جداً، تتصرف وفق ما تقوله الصورة: تردّ عليها أو تضخّمها أو تقلب حكايتها. الخلفية بلون الكريم أو فاتحة مع فراغ واسع، ويحمل العنصر الألوان بينما تأتي الشخوص والنص بخطوط رفيعة سوداء أو رمادية داكنة. النص سطر قصير خفيف فيه شيء من الدعابة أو التورية بخط اليد، كأنه خاطرة أحد الشخوص أو تعليق جانبي، لا مجرد اسم الشيء.",
-    "traits": ["عنصر حقيقي", "شخوص بخط أسود", "حكاية صغيرة", "فراغ واسع", "حكايات يومية"],
+    "traits": ["عنصر واقعي", "شخصيات عصوية بخطوط سوداء", "سرد مصغّر", "مساحة بيضاء واسعة", "حكايات يومية"],
     "good": [
       "أشياء أو أطعمة لها بطل واضح: فنجان قهوة، قطعة كعك، شبشب، صبّار",
       "لحظات فيها مفارقة أو دعابة: بطيخة ضخمة، قطة نائمة، حقيبة سفر محشوة",
